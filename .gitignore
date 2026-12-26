@@ -1,0 +1,3 @@
+__pycache__/
+*.py[cod]
+win_or_loss.json
