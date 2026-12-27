@@ -11,4 +11,6 @@ A python number guessing game
 - Python 3
 
 ## How To Run
+```bash
 python main.py
+```
