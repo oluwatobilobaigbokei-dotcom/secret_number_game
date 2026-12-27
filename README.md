@@ -7,10 +7,13 @@ A python number guessing game
 - Prints messages in relation to the difference between secret number and players guess
 - Uses json statistics
 
-##Requirements
+## Requirements
 - Python 3
 
 ## How To Run
 ```bash
 python main.py
 ```
+
+## Project Status
+First Github project published!
